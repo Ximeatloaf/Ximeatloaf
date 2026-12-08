@@ -9,12 +9,12 @@
 ## 📊 GitHub Statistics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=larpcity&theme=tokyonight&show_icons=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=larpcity&theme=tokyonight" alt="GitHub Streak" />
+  <img src="https://github-readme-stats.vercel.app/api?username=nxenon&theme=tokyonight&show_icons=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=nxenon&theme=tokyonight" alt="GitHub Streak" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=larpcity&theme=tokyonight&layout=compact&langs_count=10" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nxenon&theme=tokyonight&layout=compact&langs_count=10" alt="Top Languages" />
 </div>
 
 ---
@@ -247,7 +247,7 @@ Recent:
 
 ---
 
-<img src="https://komarev.com/ghpvc/?username=larpcity&style=flat-square&color=blue" alt="Profile Views" />
+<img src="https://komarev.com/ghpvc/?username=nxenon&style=flat-square&color=blue" alt="Profile Views" />
 
 **Last Updated:** 2025-12-08  
 **Member Since:** 2015  
